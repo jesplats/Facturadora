@@ -1,0 +1,12 @@
+input {
+  padding: 8px;
+  margin-right: 10px;
+}
+button {
+  padding: 8px 15px;
+  background: gold;
+  font-weight: bold;
+}
+table th, table td {
+  padding: 8px;
+}
